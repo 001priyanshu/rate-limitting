@@ -1,0 +1,7 @@
+.git
+.gitignore
+.env
+.env.*
+bin/
+*.md
+.DS_Store
